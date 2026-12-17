@@ -1,8 +1,8 @@
 {
   "member": {
-    "version": "2026-12-17.311",
-    "url": "https://github.com/abdultawabredatryf-byte/lectomember/releases/download/2026-12-17.311/LectoMember.exe",
-    "sha256": "21281cae937edefd20ee0ea4e6e6f772c741cce70391223a389aa1c15cd39038"
+    "version": "2026-12-17.312",
+    "url": "https://github.com/abdultawabredatryf-byte/lectomember/releases/download/2026-12-17.312/LectoMember.exe",
+    "sha256": "f9f9694ce4bc5d880a1a49f7beacc3c0fee8f53a8f051554d22ad85557ee73ab"
   },
   "dev": {
     "version": "2026-12-17.310",
