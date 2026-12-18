@@ -1,12 +1,12 @@
 {
   "member": {
-    "version": "2026-12-18.564",
-    "url": "https://github.com/abdultawabredatryf-byte/lectomember/releases/download/2026-12-18.564/nahr-elmarefa-member.exe",
-    "sha256": "fd60968459f6d5b7a4af9efb24bd7afb78bf946e2041357dbcb18b7cf5b1cd71"
+    "version": "2026-12-18.565",
+    "url": "https://github.com/abdultawabredatryf-byte/lectomember/releases/download/2026-12-18.565/nahr-elmarefa-member.exe",
+    "sha256": "a358082c48a3113cd9b85dae2063da82a7cebd2262069e74b14a3404e7519756"
   },
   "dev": {
-    "version": "2026-12-18.561",
-    "url": "https://github.com/abdultawabredatryf-byte/lectomember/releases/download/2026-12-18.561/nahr-elmarefa.exe",
-    "sha256": "b83488e1631b19474f5a6f580a50ee42068f45c5613e722d0bf2e7e4e4414658"
+    "version": "2026-12-18.566",
+    "url": "https://github.com/abdultawabredatryf-byte/lectomember/releases/download/2026-12-18.566/nahr-elmarefa.exe",
+    "sha256": "c1270fd483e97a81bc548c0183b3b4305bcde6c04020aa11cc329466eb5e873c"
   }
 }
